@@ -1,0 +1,19 @@
+{
+  "source_table": "data/processed/hallmark50_pathway_features_extended.csv in the original workspace",
+  "source_sha256": "dcee6f0a3057f1cff706c466a1f4a5f5c854d375ffdd27f5866850bc17c20baa",
+  "release_file": "examples/hallmark_precomputed/hallmark50_pathway_scores.csv.gz",
+  "release_sha256": "26010ba5e6f7f05d8d55333903acfb3000431bff0aa3735e3b999997af8413f3",
+  "rows": 20147,
+  "columns": 79,
+  "rna_pathway_scores": 50,
+  "protein_pathway_scores": 21,
+  "sections": {
+    "A1_LN": 3484,
+    "A1_TON": 4326,
+    "D1_LN": 3359,
+    "D1_TON": 4518,
+    "S3_TON": 4460
+  },
+  "label": "y_follicular (0/1)",
+  "source_code": "Original study preprocessing pipeline; not included in the reusable tool package"
+}
