@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this release, please cite the accompanying PathTrans manuscript."
+title: "PathTrans: Pathway-wise Selective Transfer Learning with Spatial Mixed Effects for Multi-Omics Prediction"
+authors:
+  - family-names: Liu
+    given-names: Zhe
+  - family-names: Park
+    given-names: Taesung
+type: software
